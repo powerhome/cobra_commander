@@ -190,7 +190,7 @@ GEM
     shellany (0.0.1)
     sys-uname (1.2.3)
       ffi (~> 1.1)
-    thor (1.2.2)
+    thor (1.5.0)
     tomlrb (2.0.3)
     tty-color (0.6.0)
     tty-command (0.10.1)
